@@ -1,17 +1,18 @@
 # Power 6/55 Forecast Results
 
-- Evaluated draws: **25**
-- Pending forecasts: **1**
+- Evaluated draws: **26**
+- Pending forecasts: **0**
 
 | Strategy | Draws | Tickets | >=3 | >=3 rate | Gain (VND) | Net (VND) | ROI |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| PortfolioEnsemble | 25 | 750 | 10 | 1.33% | 500,000 | -7,000,000 | -93.33% |
-| UnseenPortfolioEnsemble | 25 | 750 | 10 | 1.33% | 500,000 | -7,000,000 | -93.33% |
+| PortfolioEnsemble | 26 | 780 | 10 | 1.28% | 500,000 | -7,300,000 | -93.59% |
+| UnseenPortfolioEnsemble | 26 | 780 | 10 | 1.28% | 500,000 | -7,300,000 | -93.59% |
 
 ## Latest evaluated draws
 
 | Draw | Date | Actual main | Special | Portfolio >=3 | Portfolio gain |
 |---:|---|---|---:|---:|---:|
+| 01430 | 2026-11-28 | [4, 27, 37, 39, 42, 49] | 23 | 0 | 0 |
 | 01429 | 2026-11-26 | [14, 18, 24, 28, 34, 55] | 32 | 0 | 0 |
 | 01428 | 2026-11-24 | [36, 40, 43, 46, 50, 55] | 15 | 0 | 0 |
 | 01427 | 2026-11-21 | [7, 29, 44, 45, 50, 54] | 39 | 0 | 0 |
@@ -21,77 +22,76 @@
 | 01423 | 2026-11-12 | [17, 25, 33, 34, 35, 36] | 48 | 0 | 0 |
 | 01422 | 2026-11-10 | [1, 2, 21, 38, 39, 51] | 12 | 0 | 0 |
 | 01421 | 2026-11-07 | [5, 19, 20, 26, 44, 53] | 39 | 0 | 0 |
-| 01420 | 2026-11-05 | [6, 20, 34, 41, 49, 52] | 36 | 0 | 0 |
 
-## Forecast numbers vs actual — draw 01429
+## Forecast numbers vs actual — draw 01430
 
-- Date: **2026-11-26**
-- Forecast generated (UTC): **2026-11-25T22:40:00.536619+00:00**
-- Actual main: **[14, 18, 24, 28, 34, 55]**
-- Actual special: **32**
+- Date: **2026-11-28**
+- Forecast generated (UTC): **2026-11-27T22:13:32.578408+00:00**
+- Actual main: **[4, 27, 37, 39, 42, 49]**
+- Actual special: **23**
 
 ### PortfolioEnsemble — 30 tickets
 
-1. **[7, 18, 20, 22, 38, 45]** — 1 main matches; prize 0 VND (none)
-2. **[5, 7, 13, 18, 22, 41]** — 1 main matches; prize 0 VND (none)
-3. **[16, 22, 32, 38, 39, 53]** — 0 main matches; prize 0 VND (none)
-4. **[1, 7, 16, 23, 50, 55]** — 1 main matches; prize 0 VND (none)
-5. **[1, 20, 31, 36, 39, 41]** — 0 main matches; prize 0 VND (none)
-6. **[18, 21, 25, 27, 39, 55]** — 2 main matches; prize 0 VND (none)
-7. **[1, 9, 11, 21, 22, 28]** — 1 main matches; prize 0 VND (none)
-8. **[9, 18, 33, 34, 36, 53]** — 2 main matches; prize 0 VND (none)
-9. **[7, 14, 26, 29, 33, 39]** — 1 main matches; prize 0 VND (none)
-10. **[1, 13, 27, 34, 38, 50]** — 1 main matches; prize 0 VND (none)
-11. **[5, 11, 20, 29, 53, 55]** — 1 main matches; prize 0 VND (none)
-12. **[11, 18, 23, 26, 31, 32]** — 1 main matches; prize 0 VND (none)
-13. **[7, 13, 25, 27, 31, 53]** — 0 main matches; prize 0 VND (none)
-14. **[9, 14, 38, 41, 45, 55]** — 2 main matches; prize 0 VND (none)
-15. **[13, 16, 20, 21, 23, 33]** — 0 main matches; prize 0 VND (none)
-16. **[16, 18, 28, 29, 45, 50]** — 2 main matches; prize 0 VND (none)
-17. **[5, 9, 20, 27, 32, 45]** — 0 main matches; prize 0 VND (none)
-18. **[5, 25, 26, 28, 36, 38]** — 1 main matches; prize 0 VND (none)
-19. **[1, 5, 14, 18, 23, 25]** — 2 main matches; prize 0 VND (none)
-20. **[7, 11, 16, 25, 34, 41]** — 1 main matches; prize 0 VND (none)
-21. **[21, 23, 29, 31, 38, 41]** — 0 main matches; prize 0 VND (none)
-22. **[9, 20, 22, 25, 26, 50]** — 0 main matches; prize 0 VND (none)
-23. **[11, 13, 18, 36, 38, 39]** — 1 main matches; prize 0 VND (none)
-24. **[1, 7, 32, 33, 38, 55]** — 1 main matches; prize 0 VND (none)
-25. **[5, 22, 23, 34, 39, 45]** — 1 main matches; prize 0 VND (none)
-26. **[7, 14, 27, 28, 31, 36]** — 2 main matches; prize 0 VND (none)
-27. **[7, 21, 26, 39, 50, 53]** — 0 main matches; prize 0 VND (none)
-28. **[7, 20, 23, 28, 29, 34]** — 2 main matches; prize 0 VND (none)
-29. **[18, 20, 27, 33, 41, 50]** — 1 main matches; prize 0 VND (none)
-30. **[7, 11, 21, 32, 36, 45]** — 0 main matches; prize 0 VND (none)
+1. **[5, 7, 18, 20, 45, 55]** — 0 main matches; prize 0 VND (none)
+2. **[7, 13, 18, 22, 41, 55]** — 0 main matches; prize 0 VND (none)
+3. **[5, 16, 22, 26, 39, 53]** — 1 main matches; prize 0 VND (none)
+4. **[14, 28, 34, 36, 38, 55]** — 0 main matches; prize 0 VND (none)
+5. **[1, 22, 24, 28, 45, 50]** — 0 main matches; prize 0 VND (none)
+6. **[7, 11, 16, 21, 23, 28]** — 0 main matches; prize 0 VND (none)
+7. **[18, 21, 24, 31, 38, 39]** — 1 main matches; prize 0 VND (none)
+8. **[9, 16, 24, 25, 27, 55]** — 1 main matches; prize 0 VND (none)
+9. **[7, 25, 33, 38, 50, 53]** — 0 main matches; prize 0 VND (none)
+10. **[1, 16, 18, 29, 33, 36]** — 0 main matches; prize 0 VND (none)
+11. **[20, 23, 29, 38, 39, 50]** — 1 main matches; prize 0 VND (none)
+12. **[9, 11, 14, 39, 41, 45]** — 1 main matches; prize 0 VND (none)
+13. **[7, 13, 24, 26, 29, 34]** — 0 main matches; prize 0 VND (none)
+14. **[18, 20, 25, 26, 28, 41]** — 0 main matches; prize 0 VND (none)
+15. **[1, 13, 14, 21, 53, 55]** — 0 main matches; prize 0 VND (none)
+16. **[13, 16, 20, 31, 38, 45]** — 0 main matches; prize 0 VND (none)
+17. **[1, 7, 27, 31, 36, 39]** — 2 main matches; prize 0 VND (none)
+18. **[5, 11, 18, 27, 34, 50]** — 1 main matches; prize 0 VND (none)
+19. **[11, 26, 31, 33, 50, 55]** — 0 main matches; prize 0 VND (none)
+20. **[5, 13, 23, 25, 36, 45]** — 0 main matches; prize 0 VND (none)
+21. **[5, 7, 14, 20, 24, 33]** — 0 main matches; prize 0 VND (none)
+22. **[9, 14, 18, 22, 23, 38]** — 0 main matches; prize 0 VND (none)
+23. **[21, 33, 34, 41, 45, 55]** — 0 main matches; prize 0 VND (none)
+24. **[7, 9, 28, 31, 34, 53]** — 0 main matches; prize 0 VND (none)
+25. **[18, 27, 28, 29, 45, 53]** — 1 main matches; prize 0 VND (none)
+26. **[1, 5, 11, 29, 38, 55]** — 0 main matches; prize 0 VND (none)
+27. **[7, 21, 22, 36, 45, 50]** — 0 main matches; prize 0 VND (none)
+28. **[23, 24, 28, 36, 39, 55]** — 1 main matches; prize 0 VND (none)
+29. **[9, 16, 26, 31, 50, 55]** — 0 main matches; prize 0 VND (none)
+30. **[20, 22, 25, 27, 53, 55]** — 1 main matches; prize 0 VND (none)
 
 ### UnseenPortfolioEnsemble — 30 tickets
 
-1. **[7, 18, 20, 22, 38, 45]** — 1 main matches; prize 0 VND (none)
-2. **[5, 7, 13, 18, 22, 41]** — 1 main matches; prize 0 VND (none)
-3. **[16, 22, 32, 38, 39, 53]** — 0 main matches; prize 0 VND (none)
-4. **[1, 7, 16, 23, 50, 55]** — 1 main matches; prize 0 VND (none)
-5. **[1, 20, 31, 36, 39, 41]** — 0 main matches; prize 0 VND (none)
-6. **[18, 21, 25, 27, 39, 55]** — 2 main matches; prize 0 VND (none)
-7. **[1, 9, 11, 21, 22, 28]** — 1 main matches; prize 0 VND (none)
-8. **[9, 18, 33, 34, 36, 53]** — 2 main matches; prize 0 VND (none)
-9. **[7, 14, 26, 29, 33, 39]** — 1 main matches; prize 0 VND (none)
-10. **[1, 13, 27, 34, 38, 50]** — 1 main matches; prize 0 VND (none)
-11. **[5, 11, 20, 29, 53, 55]** — 1 main matches; prize 0 VND (none)
-12. **[11, 18, 23, 26, 31, 32]** — 1 main matches; prize 0 VND (none)
-13. **[7, 13, 25, 27, 31, 53]** — 0 main matches; prize 0 VND (none)
-14. **[9, 14, 38, 41, 45, 55]** — 2 main matches; prize 0 VND (none)
-15. **[13, 16, 20, 21, 23, 33]** — 0 main matches; prize 0 VND (none)
-16. **[16, 18, 28, 29, 45, 50]** — 2 main matches; prize 0 VND (none)
-17. **[5, 9, 20, 27, 32, 45]** — 0 main matches; prize 0 VND (none)
-18. **[5, 25, 26, 28, 36, 38]** — 1 main matches; prize 0 VND (none)
-19. **[1, 5, 14, 18, 23, 25]** — 2 main matches; prize 0 VND (none)
-20. **[7, 11, 16, 25, 34, 41]** — 1 main matches; prize 0 VND (none)
-21. **[21, 23, 29, 31, 38, 41]** — 0 main matches; prize 0 VND (none)
-22. **[9, 20, 22, 25, 26, 50]** — 0 main matches; prize 0 VND (none)
-23. **[11, 13, 18, 36, 38, 39]** — 1 main matches; prize 0 VND (none)
-24. **[1, 7, 32, 33, 38, 55]** — 1 main matches; prize 0 VND (none)
-25. **[5, 22, 23, 34, 39, 45]** — 1 main matches; prize 0 VND (none)
-26. **[7, 14, 27, 28, 31, 36]** — 2 main matches; prize 0 VND (none)
-27. **[7, 21, 26, 39, 50, 53]** — 0 main matches; prize 0 VND (none)
-28. **[7, 20, 23, 28, 29, 34]** — 2 main matches; prize 0 VND (none)
-29. **[18, 20, 27, 33, 41, 50]** — 1 main matches; prize 0 VND (none)
-30. **[7, 11, 21, 32, 36, 45]** — 0 main matches; prize 0 VND (none)
+1. **[5, 7, 18, 20, 45, 55]** — 0 main matches; prize 0 VND (none)
+2. **[7, 13, 18, 22, 41, 55]** — 0 main matches; prize 0 VND (none)
+3. **[5, 16, 22, 26, 39, 53]** — 1 main matches; prize 0 VND (none)
+4. **[14, 28, 34, 36, 38, 55]** — 0 main matches; prize 0 VND (none)
+5. **[1, 22, 24, 28, 45, 50]** — 0 main matches; prize 0 VND (none)
+6. **[7, 11, 16, 21, 23, 28]** — 0 main matches; prize 0 VND (none)
+7. **[18, 21, 24, 31, 38, 39]** — 1 main matches; prize 0 VND (none)
+8. **[9, 16, 24, 25, 27, 55]** — 1 main matches; prize 0 VND (none)
+9. **[7, 25, 33, 38, 50, 53]** — 0 main matches; prize 0 VND (none)
+10. **[1, 16, 18, 29, 33, 36]** — 0 main matches; prize 0 VND (none)
+11. **[20, 23, 29, 38, 39, 50]** — 1 main matches; prize 0 VND (none)
+12. **[9, 11, 14, 39, 41, 45]** — 1 main matches; prize 0 VND (none)
+13. **[7, 13, 24, 26, 29, 34]** — 0 main matches; prize 0 VND (none)
+14. **[18, 20, 25, 26, 28, 41]** — 0 main matches; prize 0 VND (none)
+15. **[1, 13, 14, 21, 53, 55]** — 0 main matches; prize 0 VND (none)
+16. **[13, 16, 20, 31, 38, 45]** — 0 main matches; prize 0 VND (none)
+17. **[1, 7, 27, 31, 36, 39]** — 2 main matches; prize 0 VND (none)
+18. **[5, 11, 18, 27, 34, 50]** — 1 main matches; prize 0 VND (none)
+19. **[11, 26, 31, 33, 50, 55]** — 0 main matches; prize 0 VND (none)
+20. **[5, 13, 23, 25, 36, 45]** — 0 main matches; prize 0 VND (none)
+21. **[5, 7, 14, 20, 24, 33]** — 0 main matches; prize 0 VND (none)
+22. **[9, 14, 18, 22, 23, 38]** — 0 main matches; prize 0 VND (none)
+23. **[21, 33, 34, 41, 45, 55]** — 0 main matches; prize 0 VND (none)
+24. **[7, 9, 28, 31, 34, 53]** — 0 main matches; prize 0 VND (none)
+25. **[18, 27, 28, 29, 45, 53]** — 1 main matches; prize 0 VND (none)
+26. **[1, 5, 11, 29, 38, 55]** — 0 main matches; prize 0 VND (none)
+27. **[7, 21, 22, 36, 45, 50]** — 0 main matches; prize 0 VND (none)
+28. **[23, 24, 28, 36, 39, 55]** — 1 main matches; prize 0 VND (none)
+29. **[9, 16, 26, 31, 50, 55]** — 0 main matches; prize 0 VND (none)
+30. **[20, 22, 25, 27, 53, 55]** — 1 main matches; prize 0 VND (none)
