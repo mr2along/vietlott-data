@@ -1,7 +1,7 @@
 {
-  "raw_rows": 1430,
-  "parsed_rows": 1430,
-  "benchmark_rows": 1430,
+  "raw_rows": 1431,
+  "parsed_rows": 1431,
+  "benchmark_rows": 1431,
   "quarantined_rows": 0,
   "quarantined_ids": [],
   "validation_errors": [],
