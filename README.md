@@ -3210,13 +3210,13 @@ Ticket cost is assumed to be 10,000 VND. Payouts use the configured prize values
 | 32 | 2026-09-15 | 91 |
 | 48 | 2026-09-26 | 80 |
 | 30 | 2026-10-20 | 56 |
-| 10 | 2026-11-03 | 42 |
 | 22 | 2026-11-03 | 42 |
 | 31 | 2026-11-03 | 42 |
+| 10 | 2026-11-03 | 42 |
+| 19 | 2026-11-07 | 38 |
 | 26 | 2026-11-07 | 38 |
 | 53 | 2026-11-07 | 38 |
-| 19 | 2026-11-07 | 38 |
-| 1 | 2026-11-10 | 35 |
+| 51 | 2026-11-10 | 35 |
 
 ### 📆 Số ngày từ lần xuất hiện cuối cùng (Days Since Last Appearance - All Numbers)
 | result | last_date | days_since |
