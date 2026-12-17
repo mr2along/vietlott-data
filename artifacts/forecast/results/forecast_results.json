@@ -31944,39 +31944,1005 @@
           "prize_type": "none"
         }
       }
+    },
+    {
+      "target_draw_id": "01438",
+      "target_draw_date": "2026-12-17",
+      "forecast_generated_at_utc": "2026-12-15T16:58:03.436040+00:00",
+      "actual": {
+        "id": "01438",
+        "date": "2026-12-17",
+        "main": [
+          14,
+          23,
+          39,
+          44,
+          53,
+          55
+        ],
+        "special": 24
+      },
+      "portfolio_ensemble": {
+        "forecast_numbers": [
+          [
+            7,
+            16,
+            18,
+            34,
+            39,
+            41
+          ],
+          [
+            7,
+            13,
+            16,
+            22,
+            32,
+            55
+          ],
+          [
+            7,
+            11,
+            18,
+            28,
+            34,
+            41
+          ],
+          [
+            5,
+            13,
+            20,
+            38,
+            41,
+            43
+          ],
+          [
+            2,
+            3,
+            8,
+            18,
+            43,
+            50
+          ],
+          [
+            9,
+            25,
+            34,
+            40,
+            43,
+            55
+          ],
+          [
+            7,
+            21,
+            27,
+            38,
+            40,
+            45
+          ],
+          [
+            3,
+            14,
+            21,
+            29,
+            41,
+            55
+          ],
+          [
+            3,
+            7,
+            9,
+            14,
+            36,
+            53
+          ],
+          [
+            2,
+            13,
+            14,
+            27,
+            34,
+            39
+          ],
+          [
+            22,
+            25,
+            41,
+            45,
+            50,
+            53
+          ],
+          [
+            20,
+            25,
+            28,
+            29,
+            38,
+            39
+          ],
+          [
+            3,
+            22,
+            28,
+            34,
+            36,
+            38
+          ],
+          [
+            8,
+            11,
+            32,
+            36,
+            40,
+            41
+          ],
+          [
+            5,
+            11,
+            16,
+            21,
+            22,
+            43
+          ],
+          [
+            8,
+            16,
+            27,
+            28,
+            43,
+            53
+          ],
+          [
+            9,
+            20,
+            21,
+            32,
+            34,
+            50
+          ],
+          [
+            3,
+            13,
+            18,
+            20,
+            40,
+            53
+          ],
+          [
+            2,
+            9,
+            16,
+            29,
+            38,
+            41
+          ],
+          [
+            8,
+            13,
+            38,
+            39,
+            50,
+            55
+          ],
+          [
+            5,
+            8,
+            16,
+            29,
+            34,
+            45
+          ],
+          [
+            14,
+            18,
+            32,
+            39,
+            43,
+            45
+          ],
+          [
+            2,
+            7,
+            20,
+            25,
+            36,
+            45
+          ],
+          [
+            3,
+            5,
+            27,
+            39,
+            41,
+            55
+          ],
+          [
+            3,
+            7,
+            9,
+            27,
+            29,
+            32
+          ],
+          [
+            11,
+            14,
+            16,
+            28,
+            40,
+            53
+          ],
+          [
+            2,
+            5,
+            7,
+            13,
+            28,
+            50
+          ],
+          [
+            5,
+            11,
+            18,
+            25,
+            38,
+            55
+          ],
+          [
+            7,
+            11,
+            20,
+            22,
+            39,
+            43
+          ],
+          [
+            5,
+            18,
+            20,
+            28,
+            40,
+            50
+          ]
+        ],
+        "tickets": 30,
+        "tickets_ge3": 0,
+        "tickets_ge3_rate_pct": 0.0,
+        "tickets_ge4": 0,
+        "tickets_ge5": 0,
+        "jackpot1_hits": 0,
+        "jackpot2_hits": 0,
+        "match_histogram": {
+          "0": 14,
+          "1": 9,
+          "2": 7,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "gain_vnd": 0,
+        "cost_vnd": 300000,
+        "net_profit_vnd": -300000,
+        "roi_pct": -100.0,
+        "ticket_results": [
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          }
+        ]
+      },
+      "unseen_portfolio_ensemble": {
+        "forecast_numbers": [
+          [
+            7,
+            16,
+            18,
+            34,
+            39,
+            41
+          ],
+          [
+            7,
+            13,
+            16,
+            22,
+            32,
+            55
+          ],
+          [
+            7,
+            11,
+            18,
+            28,
+            34,
+            41
+          ],
+          [
+            5,
+            13,
+            20,
+            38,
+            41,
+            43
+          ],
+          [
+            2,
+            3,
+            8,
+            18,
+            43,
+            50
+          ],
+          [
+            9,
+            25,
+            34,
+            40,
+            43,
+            55
+          ],
+          [
+            7,
+            21,
+            27,
+            38,
+            40,
+            45
+          ],
+          [
+            3,
+            14,
+            21,
+            29,
+            41,
+            55
+          ],
+          [
+            3,
+            7,
+            9,
+            14,
+            36,
+            53
+          ],
+          [
+            2,
+            13,
+            14,
+            27,
+            34,
+            39
+          ],
+          [
+            22,
+            25,
+            41,
+            45,
+            50,
+            53
+          ],
+          [
+            20,
+            25,
+            28,
+            29,
+            38,
+            39
+          ],
+          [
+            3,
+            22,
+            28,
+            34,
+            36,
+            38
+          ],
+          [
+            8,
+            11,
+            32,
+            36,
+            40,
+            41
+          ],
+          [
+            5,
+            11,
+            16,
+            21,
+            22,
+            43
+          ],
+          [
+            8,
+            16,
+            27,
+            28,
+            43,
+            53
+          ],
+          [
+            9,
+            20,
+            21,
+            32,
+            34,
+            50
+          ],
+          [
+            3,
+            13,
+            18,
+            20,
+            40,
+            53
+          ],
+          [
+            2,
+            9,
+            16,
+            29,
+            38,
+            41
+          ],
+          [
+            8,
+            13,
+            38,
+            39,
+            50,
+            55
+          ],
+          [
+            5,
+            8,
+            16,
+            29,
+            34,
+            45
+          ],
+          [
+            14,
+            18,
+            32,
+            39,
+            43,
+            45
+          ],
+          [
+            2,
+            7,
+            20,
+            25,
+            36,
+            45
+          ],
+          [
+            3,
+            5,
+            27,
+            39,
+            41,
+            55
+          ],
+          [
+            3,
+            7,
+            9,
+            27,
+            29,
+            32
+          ],
+          [
+            11,
+            14,
+            16,
+            28,
+            40,
+            53
+          ],
+          [
+            2,
+            5,
+            7,
+            13,
+            28,
+            50
+          ],
+          [
+            5,
+            11,
+            18,
+            25,
+            38,
+            55
+          ],
+          [
+            7,
+            11,
+            20,
+            22,
+            39,
+            43
+          ],
+          [
+            5,
+            18,
+            20,
+            28,
+            40,
+            50
+          ]
+        ],
+        "tickets": 30,
+        "tickets_ge3": 0,
+        "tickets_ge3_rate_pct": 0.0,
+        "tickets_ge4": 0,
+        "tickets_ge5": 0,
+        "jackpot1_hits": 0,
+        "jackpot2_hits": 0,
+        "match_histogram": {
+          "0": 14,
+          "1": 9,
+          "2": 7,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "gain_vnd": 0,
+        "cost_vnd": 300000,
+        "net_profit_vnd": -300000,
+        "roi_pct": -100.0,
+        "ticket_results": [
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 2,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 1,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          },
+          {
+            "main_matches": 0,
+            "special_match": false,
+            "prize_vnd": 0,
+            "prize_type": "none"
+          }
+        ]
+      },
+      "single_models": {
+        "Bayesian": {
+          "forecast_numbers": [
+            7,
+            41,
+            16,
+            34,
+            18,
+            11
+          ],
+          "main_matches": 0,
+          "special_match": false,
+          "prize_vnd": 0,
+          "prize_type": "none"
+        },
+        "ExponentialDecay": {
+          "forecast_numbers": [
+            7,
+            11,
+            18,
+            28,
+            34,
+            41
+          ],
+          "main_matches": 0,
+          "special_match": false,
+          "prize_vnd": 0,
+          "prize_type": "none"
+        },
+        "LogisticProbability": {
+          "forecast_numbers": [
+            16,
+            32,
+            22,
+            55,
+            7,
+            13
+          ],
+          "main_matches": 1,
+          "special_match": false,
+          "prize_vnd": 0,
+          "prize_type": "none"
+        },
+        "RankEnsemble": {
+          "forecast_numbers": [
+            7,
+            16,
+            11,
+            41,
+            18,
+            32
+          ],
+          "main_matches": 0,
+          "special_match": false,
+          "prize_vnd": 0,
+          "prize_type": "none"
+        }
+      }
     }
   ],
-  "pending_target_draw_ids": [
-    "01438"
-  ],
+  "pending_target_draw_ids": [],
   "summary": {
     "PortfolioEnsemble": {
-      "draws_evaluated": 33,
-      "tickets": 990,
+      "draws_evaluated": 34,
+      "tickets": 1020,
       "tickets_ge3": 12,
-      "tickets_ge3_rate_pct": 1.2121212121212122,
+      "tickets_ge3_rate_pct": 1.1764705882352942,
       "tickets_ge4": 0,
       "tickets_ge5": 0,
       "jackpot1_hits": 0,
       "jackpot2_hits": 0,
       "gain_vnd": 600000,
-      "cost_vnd": 9900000,
-      "net_profit_vnd": -9300000,
-      "roi_pct": -93.93939393939394
+      "cost_vnd": 10200000,
+      "net_profit_vnd": -9600000,
+      "roi_pct": -94.11764705882352
     },
     "UnseenPortfolioEnsemble": {
-      "draws_evaluated": 33,
-      "tickets": 990,
+      "draws_evaluated": 34,
+      "tickets": 1020,
       "tickets_ge3": 12,
-      "tickets_ge3_rate_pct": 1.2121212121212122,
+      "tickets_ge3_rate_pct": 1.1764705882352942,
       "tickets_ge4": 0,
       "tickets_ge5": 0,
       "jackpot1_hits": 0,
       "jackpot2_hits": 0,
       "gain_vnd": 600000,
-      "cost_vnd": 9900000,
-      "net_profit_vnd": -9300000,
-      "roi_pct": -93.93939393939394
+      "cost_vnd": 10200000,
+      "net_profit_vnd": -9600000,
+      "roi_pct": -94.11764705882352
     }
   },
   "method": {
