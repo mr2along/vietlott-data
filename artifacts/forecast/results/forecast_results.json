@@ -33882,7 +33882,9 @@
       }
     }
   ],
-  "pending_target_draw_ids": [],
+  "pending_target_draw_ids": [
+    "01440"
+  ],
   "summary": {
     "PortfolioEnsemble": {
       "draws_evaluated": 35,
