@@ -49,13 +49,103 @@
 
 Forecasts are published for research and retrospective evaluation only. Lottery draws are random; model outputs do not guarantee future results.
 
-### Next-draw forecast
+### Next-draw forecast — draw **#01442**
 
-> The stored forecast targets draw **#01441**, but the latest result loaded is **#01441**. The forecast is not presented as upcoming; the next expected target is **#01442**.
+- **Target date:** 2026-12-26 (Saturday)
+- **Data cutoff:** draw #01441 dated 2026-12-24
+- **Generated (UTC):** 2026-12-25T19:25:57.278422+00:00
+
+These are research forecasts, not guaranteed outcomes. The special number is excluded from model features.
+
+#### Single-line model predictions
+
+| Model | Predicted numbers |
+|---|---|
+| Bayesian | 05, 07, 18, 21, 39, 41 |
+| ExponentialDecay | 07, 14, 18, 21, 44, 45 |
+| LogisticProbability | 08, 11, 16, 22, 25, 39 |
+| RankEnsemble | 07, 08, 14, 16, 18, 39 |
+
+<details>
+<summary>PortfolioEnsemble — 30 ticket combinations</summary>
+
+| # | Predicted combination |
+|---:|---|
+| 1 | 05, 07, 18, 21, 39, 41 |
+| 2 | 07, 14, 18, 21, 44, 45 |
+| 3 | 08, 11, 16, 22, 25, 39 |
+| 4 | 02, 07, 09, 16, 22, 55 |
+| 5 | 11, 13, 28, 34, 41, 45 |
+| 6 | 02, 03, 27, 39, 43, 45 |
+| 7 | 07, 11, 20, 27, 38, 50 |
+| 8 | 07, 08, 13, 23, 43, 53 |
+| 9 | 14, 23, 32, 34, 38, 39 |
+| 10 | 02, 11, 21, 32, 40, 53 |
+| 11 | 05, 16, 18, 23, 27, 28 |
+| 12 | 14, 25, 27, 41, 53, 55 |
+| 13 | 03, 07, 25, 28, 32, 44 |
+| 14 | 05, 09, 13, 20, 39, 44 |
+| 15 | 08, 21, 22, 27, 34, 44 |
+| 16 | 02, 08, 09, 18, 38, 41 |
+| 17 | 05, 22, 34, 40, 41, 43 |
+| 18 | 21, 28, 39, 43, 50, 55 |
+| 19 | 18, 20, 25, 34, 40, 43 |
+| 20 | 07, 16, 38, 39, 45, 53 |
+| 21 | 03, 13, 14, 16, 21, 50 |
+| 22 | 03, 11, 18, 22, 23, 55 |
+| 23 | 11, 14, 16, 41, 43, 44 |
+| 24 | 02, 07, 14, 20, 22, 28 |
+| 25 | 02, 13, 18, 25, 39, 50 |
+| 26 | 05, 08, 20, 32, 45, 55 |
+| 27 | 09, 21, 23, 25, 41, 45 |
+| 28 | 03, 07, 08, 09, 11, 34 |
+| 29 | 07, 13, 27, 32, 40, 55 |
+| 30 | 05, 07, 23, 25, 34, 50 |
+
+</details>
+
+
+<details>
+<summary>UnseenPortfolioEnsemble — 30 ticket combinations</summary>
+
+| # | Predicted combination |
+|---:|---|
+| 1 | 05, 07, 18, 21, 39, 41 |
+| 2 | 07, 14, 18, 21, 44, 45 |
+| 3 | 08, 11, 16, 22, 25, 39 |
+| 4 | 02, 07, 09, 16, 22, 55 |
+| 5 | 11, 13, 28, 34, 41, 45 |
+| 6 | 02, 03, 27, 39, 43, 45 |
+| 7 | 07, 11, 20, 27, 38, 50 |
+| 8 | 07, 08, 13, 23, 43, 53 |
+| 9 | 14, 23, 32, 34, 38, 39 |
+| 10 | 02, 11, 21, 32, 40, 53 |
+| 11 | 05, 16, 18, 23, 27, 28 |
+| 12 | 14, 25, 27, 41, 53, 55 |
+| 13 | 03, 07, 25, 28, 32, 44 |
+| 14 | 05, 09, 13, 20, 39, 44 |
+| 15 | 08, 21, 22, 27, 34, 44 |
+| 16 | 02, 08, 09, 18, 38, 41 |
+| 17 | 05, 22, 34, 40, 41, 43 |
+| 18 | 21, 28, 39, 43, 50, 55 |
+| 19 | 18, 20, 25, 34, 40, 43 |
+| 20 | 07, 16, 38, 39, 45, 53 |
+| 21 | 03, 13, 14, 16, 21, 50 |
+| 22 | 03, 11, 18, 22, 23, 55 |
+| 23 | 11, 14, 16, 41, 43, 44 |
+| 24 | 02, 07, 14, 20, 22, 28 |
+| 25 | 02, 13, 18, 25, 39, 50 |
+| 26 | 05, 08, 20, 32, 45, 55 |
+| 27 | 09, 21, 23, 25, 41, 45 |
+| 28 | 03, 07, 08, 09, 11, 34 |
+| 29 | 07, 13, 27, 32, 40, 55 |
+| 30 | 05, 07, 23, 25, 34, 50 |
+
+</details>
 
 ### Realized forecast results
 
-Completed forecasts: **37**; pending forecasts: **0**. A small historical sample does not establish predictive advantage.
+Completed forecasts: **37**; pending forecasts: **1**. A small historical sample does not establish predictive advantage.
 
 | Strategy | Draws | Tickets | Tickets with ≥3 matches | ≥3-match rate | Payout (VND) | Net (VND) | ROI |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -3472,8 +3562,8 @@ Ticket cost is assumed to be 10,000 VND. Payouts use the configured prize values
 | 32 | 2026-09-15 | 100 |
 | 48 | 2026-09-26 | 89 |
 | 30 | 2026-10-20 | 65 |
-| 31 | 2026-11-03 | 51 |
 | 22 | 2026-11-03 | 51 |
+| 31 | 2026-11-03 | 51 |
 | 26 | 2026-11-07 | 47 |
 | 1 | 2026-11-10 | 44 |
 | 33 | 2026-11-12 | 42 |
