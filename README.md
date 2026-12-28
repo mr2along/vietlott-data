@@ -3564,8 +3564,8 @@ Ticket cost is assumed to be 10,000 VND. Payouts use the configured prize values
 | 22 | 2026-11-03 | 53 |
 | 26 | 2026-11-07 | 49 |
 | 1 | 2026-11-10 | 46 |
-| 35 | 2026-11-12 | 44 |
 | 33 | 2026-11-12 | 44 |
+| 35 | 2026-11-12 | 44 |
 | 47 | 2026-11-14 | 42 |
 
 ### 📆 Số ngày từ lần xuất hiện cuối cùng (Days Since Last Appearance - All Numbers)
